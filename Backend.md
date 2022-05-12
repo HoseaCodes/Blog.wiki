@@ -1,0 +1,32 @@
+
+### Business Logic
+
+### Enpoints
+
+Test enpoints on test server:
+
+Simply visit [Test Server](https://app.swaggerhub.com/apis-docs/HoseaCodes/Hoseacodes/1.0.0#/)
+
+Test endpoints locally by:
+
+```bash
+/* Change directories into Swagger Server */
+
+cd swagger-server
+
+/* Run Server */
+
+npm start
+
+/* The server will be live on http://localhost:8080/docs */
+```
+
+After completing the instructions to run locally click here: [Local Server](http://localhost:8080/docs)
+
+- /articles
+- /articles/:id
+- /upload
+- /destory
+- /register
+- /login
+- /refresh_token
