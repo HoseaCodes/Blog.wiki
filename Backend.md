@@ -30,3 +30,14 @@ After completing the instructions to run locally click here: [Local Server](http
 - /register
 - /login
 - /refresh_token
+
+
+### Testing
+
+This project uses Jest for testing. Visit https://jestjs.io for details.
+
+To execute tests:
+
+```bash
+npm test
+```
