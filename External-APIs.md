@@ -1,4 +1,3 @@
-## External APIs
 
 - [Send Grid](https://app.sendgrid.com/)
 - [Get Form](https://getform.io/)
