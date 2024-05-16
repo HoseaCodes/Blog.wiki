@@ -1,6 +1,8 @@
 ## Backups
 
-**MongoDB** is a popular NoSQL document database that is used to store large amounts of unstructured data. It is critical to back up this data so that it can be easily restored in the event of a failure or other problem.
+### Resources
+
+AWS Secured Bucket - hc-mongodbback
 
 ### Automating MongoDB backups using Node.js. 
 
