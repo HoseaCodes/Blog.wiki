@@ -40,3 +40,5 @@ In Node.js, **child processes** are separate processes that run independently of
 - https://medium.com/@rupaak/mongodb-dump-and-restore-using-mongodump-and-mongorestore-18ebb02b60f9
 
 - https://levelup.gitconnected.com/how-to-set-up-scheduled-mongodb-backups-with-a-bit-of-node-js-b81abebfa20
+
+- https://nimamovic9.medium.com/automate-mongodb-backup-and-restore-using-aws-s3-github-actions-and-node-js-e4b608b52ba
