@@ -4,6 +4,10 @@
 
 ### Backup Database Job
 
+MongoDB’s inbuilt utility, mongodump, to generate a backup of the entire database. 
+
+The backup script is set to run weekly at 00:00 on Sunday.
+
 ## Business Logic
 
 ## Enpoints
