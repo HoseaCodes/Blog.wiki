@@ -10,6 +10,18 @@ Best Practices:
 - No pixels are used to calculate sizes
 - `em` or `rem` are used to calculate font-sizes
 
+
+### CDN
+
+A distributed network of servers that caches content close to end users. 
+
+- Improves load times
+- Reduces bandwidth costs
+- Increases availability
+- Improves Security
+
+![AWS CDN](https://i.imgur.com/DQeQ3q3.jpg)
+
 ### Images
 
 Width - Set max-width to 100% causing the images to grow or shrink depending on the size of the parent column.
