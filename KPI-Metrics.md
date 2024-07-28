@@ -1,7 +1,5 @@
 Prompt `Set metrics for a create react blog and nodejs backend`
 
-Setting metrics for a create-react-app blog with a Node.js backend involves focusing on key performance indicators (KPIs) that reflect both the development process and the user experience. Here are some recommended metrics:
-
 ### **Frontend (Create React App)**
 
 #### **Performance Metrics:**
